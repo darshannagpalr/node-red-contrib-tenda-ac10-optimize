@@ -30,8 +30,6 @@
   "engines": {
     "node": ">=18"
   },
-  "dependencies": {},
-  "devDependencies": {},
   "node-red": {
     "nodes": {
       "tenda-ac10-optimize": "tenda/tenda.js"
