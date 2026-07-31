@@ -1,0 +1,11 @@
+module.exports = {
+
+    DEFAULT_PORT: 9000,
+
+    CONNECT_TIMEOUT: 5000,
+
+    RESPONSE_TIMEOUT: 5000,
+
+    MAX_PACKET_SIZE: 65535
+
+};

@@ -1,0 +1,22 @@
+module.exports = {
+
+    HEADER_VERSION: 2,
+    HEADER_LENGTH: 4,
+
+    DIRECT_INFO: 213,
+
+    CMD_AUTH_Q: 14,
+    CMD_AUTH_K: 16,
+    CMD_ENCRYPT_Q: 18,
+    CMD_ENCRYPT_K: 20,
+
+    REQ_ROUTER_INFO: 0x0100,
+    REQ_WIFI_INFO: 0x0501,
+    REQ_LOGIN: 0x0400,
+    REQ_NETWORK_INFO: 0x0601,
+    REQ_WIFI_SCAN: 0x0505,
+    REQ_WIFI_OPTIMIZE: 0x0504,
+
+    SOURCE: 7
+
+};

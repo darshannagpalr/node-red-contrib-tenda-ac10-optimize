@@ -1,0 +1,82 @@
+<script type="text/javascript">
+    RED.nodes.registerType('tenda-ac10', {
+        category: 'network',
+        color: '#4CAF50',
+
+        defaults: {
+            name: { value: "" },
+            host: { value: "192.168.1.1", required: true },
+            username: { value: "admin", required: true },
+            password: { value: "admin", required: true },
+            operation: { value: "login", required: true }
+        },
+
+        inputs: 1,
+        outputs: 1,
+
+        icon: "font-awesome/fa-wifi",
+
+        label: function () {
+            return this.name || "Tenda AC10";
+        }
+    });
+</script>
+
+<script type="text/html" data-template-name="tenda-ac10">
+
+    <div class="form-row">
+        <label for="node-input-name">
+            <i class="fa fa-tag"></i> Name
+        </label>
+        <input type="text" id="node-input-name">
+    </div>
+
+    <div class="form-row">
+        <label for="node-input-host">
+            <i class="fa fa-globe"></i> Router IP
+        </label>
+        <input type="text" id="node-input-host">
+    </div>
+
+    <div class="form-row">
+        <label for="node-input-username">
+            <i class="fa fa-user"></i> Username
+        </label>
+        <input type="text" id="node-input-username">
+    </div>
+
+    <div class="form-row">
+        <label for="node-input-password">
+            <i class="fa fa-lock"></i> Password
+        </label>
+        <input type="password" id="node-input-password">
+    </div>
+
+    <div class="form-row">
+        <label for="node-input-operation">
+            <i class="fa fa-cogs"></i> Operation
+        </label>
+
+        <select id="node-input-operation">
+            <option value="login">Login</option>
+            <option value="routerInfo">Router Info</option>
+            <option value="wifiInfo">WiFi Info</option>
+            <option value="networkInfo">Network Info</option>
+            <option value="wifiScan">WiFi Scan</option>
+            <option value="optimize">Optimize WiFi</option>
+        </select>
+    </div>
+
+</script>
+
+<script type="text/html" data-help-name="tenda-ac10">
+
+<p>
+Node-RED node for controlling a Tenda AC10 router using the native TCP protocol.
+</p>
+
+<p>
+This node connects directly to the router without requiring HTTP APIs or Python.
+</p>
+
+</script>

@@ -1,0 +1,40 @@
+{
+  "name": "node-red-contrib-tenda-ac10-optimize",
+  "version": "0.1.0",
+  "description": "Node-RED nodes for controlling Tenda AC10 routers locally using the native TCP protocol.",
+  "license": "MIT",
+  "author": "Darshan Nagpal",
+  "keywords": [
+    "node-red",
+    "tenda",
+    "ac10",
+    "router",
+    "wifi",
+    "iot",
+    "tcp"
+  ],
+  "homepage": "https://github.com/darshannagpalr/node-red-contrib-tenda-ac10-optimize",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darshannagpalr/node-red-contrib-tenda-ac10-optimize.git"
+  },
+  "bugs": {
+    "url": "https://github.com/darshannagpalr/node-red-contrib-tenda-ac10-optimize/issues"
+  },
+  "main": "tenda/tenda.js",
+  "files": [
+    "tenda",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "node-red": {
+    "nodes": {
+      "tenda-ac10-optimize": "tenda/tenda.js"
+    }
+  }
+}
