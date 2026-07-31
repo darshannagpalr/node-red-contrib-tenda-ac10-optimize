@@ -24,6 +24,7 @@
   "main": "tenda/tenda.js",
   "files": [
     "tenda",
+    "examples",
     "README.md",
     "LICENSE"
   ],

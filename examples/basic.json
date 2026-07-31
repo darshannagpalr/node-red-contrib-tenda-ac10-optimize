@@ -1,0 +1,66 @@
+[
+	{
+		"id": "b2d7f8c9f7c5b8d1",
+		"type": "tab",
+		"label": "Tenda AC10 Basic",
+		"disabled": false,
+		"info": ""
+	},
+	{
+		"id": "7d2b8f0c8e2f3d11",
+		"type": "inject",
+		"z": "b2d7f8c9f7c5b8d1",
+		"name": "Run once",
+		"props": [
+			{
+				"p": "payload"
+			}
+		],
+		"repeat": "",
+		"crontab": "",
+		"once": true,
+		"onceDelay": 0.1,
+		"topic": "",
+		"payload": "",
+		"payloadType": "date",
+		"x": 180,
+		"y": 120,
+		"wires": [
+			[
+				"d0f1b2e3c4a59687"
+			]
+		]
+	},
+	{
+		"id": "d0f1b2e3c4a59687",
+		"type": "tenda-ac10",
+		"z": "b2d7f8c9f7c5b8d1",
+		"name": "Tenda AC10",
+		"host": "192.168.1.1",
+		"username": "admin",
+		"password": "admin",
+		"operation": "login",
+		"x": 410,
+		"y": 120,
+		"wires": [
+			[
+				"a1b2c3d4e5f60718"
+			]
+		]
+	},
+	{
+		"id": "a1b2c3d4e5f60718",
+		"type": "debug",
+		"z": "b2d7f8c9f7c5b8d1",
+		"name": "Debug payload",
+		"active": true,
+		"tosidebar": true,
+		"console": false,
+		"tostatus": false,
+		"complete": "payload",
+		"targetType": "msg",
+		"x": 650,
+		"y": 120,
+		"wires": []
+	}
+]
