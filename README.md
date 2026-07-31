@@ -164,4 +164,4 @@ If you export flows, remember that Node-RED may store node configuration values 
 
 ## License
 
-MIT
+(/LICENSE)[MIT]
